@@ -1,0 +1,8 @@
+{
+  "OpenAiApiKey": "sk-proj-...",
+  "GeminiApiKey": "AIzaSy...",
+  "AnthropicKey": "sk-ant-api03-...",
+  "OpenAiModel":  "gpt-4o-mini",
+  "GeminiModel":  "gemini-2.5-flash",
+  "ClaudeModel":  "claude-opus-4-5"
+}
